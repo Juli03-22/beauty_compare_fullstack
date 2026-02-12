@@ -1,0 +1,40 @@
+2026-02-11 20:07:38,948 - __main__ - INFO - BeautyCompare API v2.0 started successfully
+2026-02-11 20:19:18,127 - audit - WARNING - Failed login attempt for email: admin@beautycompare.com
+2026-02-11 20:19:53,831 - audit - INFO - User logged in: admin@beautycompare.com
+2026-02-11 20:19:53,855 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:19:54,003 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:19:57,718 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:19:57,721 - audit - INFO - User admin@beautycompare.com added product Studio Fix Fluid SPF 15 to cart
+2026-02-11 20:19:57,739 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:22:36,561 - __main__ - INFO - BeautyCompare API v2.0 started successfully
+2026-02-11 20:23:09,167 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:24:09,980 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:27:06,875 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:27:06,879 - audit - INFO - User admin@beautycompare.com added product Shape Tape Contour Concealer to cart
+2026-02-11 20:27:06,907 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:27:21,320 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:27:21,323 - audit - INFO - User admin@beautycompare.com added product Skin Long-Wear Foundation to cart
+2026-02-11 20:27:21,340 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:28:15,503 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-11 20:31:01,628 - audit - INFO - User logged in: cliente@test.com
+2026-02-11 20:31:01,647 - audit - INFO - User cliente@test.com accessed protected resource
+2026-02-11 20:31:01,767 - audit - INFO - User cliente@test.com accessed protected resource
+2026-02-12 08:00:57,741 - __main__ - INFO - BeautyCompare API v2.0 started successfully
+2026-02-12 09:48:34,988 - __main__ - INFO - BeautyCompare API v2.0 started successfully
+2026-02-12 09:54:49,144 - __main__ - INFO - BeautyCompare API v2.0 started successfully
+2026-02-12 09:55:25,800 - audit - INFO - User logged in: admin@beautycompare.com
+2026-02-12 09:55:25,810 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 09:55:25,854 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 09:55:28,872 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 09:55:28,874 - audit - INFO - User admin@beautycompare.com added product Studio Fix Fluid SPF 15 to cart
+2026-02-12 09:55:28,882 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 10:10:46,239 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 10:10:46,241 - audit - INFO - User admin@beautycompare.com added product Pro Filt'r Soft Matte Longwear Foundation to cart
+2026-02-12 10:10:46,253 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 10:21:22,966 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 10:21:22,970 - audit - INFO - User admin@beautycompare.com added product Pro Filt'r Soft Matte Longwear Foundation to cart
+2026-02-12 10:21:22,999 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 16:31:58,261 - __main__ - INFO - BeautyCompare API v2.0 started successfully
+2026-02-12 16:36:11,083 - audit - INFO - User logged in: admin@beautycompare.com
+2026-02-12 16:36:11,094 - audit - INFO - User admin@beautycompare.com accessed protected resource
+2026-02-12 16:36:11,136 - audit - INFO - User admin@beautycompare.com accessed protected resource
